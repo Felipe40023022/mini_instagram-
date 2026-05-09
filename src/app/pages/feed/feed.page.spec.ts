@@ -5,13 +5,21 @@ describe('FeedPage', () => {
   let component: FeedPage;
   let fixture: ComponentFixture<FeedPage>;
 
-  beforeEach(() => {
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      declarations: [FeedPage]
+    }).compileComponents();
+
     fixture = TestBed.createComponent(FeedPage);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
 
-  it('should create', () => {
+  it('should create FeedPage', () => {
     expect(component).toBeTruthy();
+  });
+
+  it('should have posts', () => {
+    expect(component.posts.length).toBeGreaterThan(0);
   });
 });
