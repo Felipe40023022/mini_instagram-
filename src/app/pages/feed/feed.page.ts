@@ -32,7 +32,7 @@ export class FeedPage implements OnInit {
   constructor(
     private api: Api, 
     private router: Router, 
-    private auth: Auth,
+    private auth: Auth
   ) 
   {
       addIcons({cameraOutline,personAdd,exitOutline});
